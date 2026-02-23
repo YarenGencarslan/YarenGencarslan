@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm Yaren 👋
 
-<!--
-**YarenGencarslan/YarenGencarslan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 3rd Year Statistics Student at Dokuz Eylül University  
+📊 Interested in Data Analysis, Statistical Modeling & Machine Learning  
+🔍 Actively seeking internship opportunities in data analysis and analytics.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 Technical Skills
+
+- Python (Pandas, NumPy, Scikit-learn)
+- R
+- SQL
+- Excel
+- Regression Analysis
+- Hypothesis Testing
+- Model Selection (AIC, Adjusted R²)
+- Data Visualization
+
+---
+
+## 📂 Featured Projects
+- 🔋 [Electric Vehicle Range Prediction](https://github.com/YarenGencarslan/elektrikli-arac-menzil-tahmini)
+- 🏥 [Clinical Risk Prediction Model](https://github.com/YarenGencarslan/clinical-risk-prediction-ml)
+
+---
+
+## 📫 Contact
+- LinkedIn: www.linkedin.com/in/yarengencarslan
+
+- Email: yarengencarslan1@gmail.com
